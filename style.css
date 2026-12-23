@@ -5,6 +5,13 @@
   padding: 0;
 }
 
+
+iframe {
+  width: 1220px;
+  height:100vh;
+  border:none;
+}
+
 .sidebar {
   width:220px;
   background-color:#f1f5f9;
@@ -15,7 +22,7 @@
 }
 
 .portfolio-container {
-flex-direction: column;
+display: flex;
 }
 
 .sidebar {
@@ -47,6 +54,7 @@ flex-direction: column;
   overflow: hidden;
   border: 1px solid #cbd5e1;
   background-color: #ffffff;
+  flex:1;
 }
 
 /* Main Footer */
@@ -67,12 +75,6 @@ body {
 font-family: 'Courier New', Courier, monospace;
 height: 100vh;
 flex-direction:column;
-}
-
-.container {
-height: calc(100vh - 65px);
-display: flex;
-flex:1;
 }
 
 .sidebar {
@@ -98,12 +100,6 @@ flex:1;
 }
 
 
-
-iframe {
-  width: 500px;;
-  height:100%;
-  border:none;
-}
 
 header {
     background: #1e293b;
